@@ -1,0 +1,7 @@
+MI TENSIÓN · VERSIÓN PARA MÓVIL
+
+Esta carpeta contiene una app web instalable (PWA). Para instalarla en Android o iPhone debe publicarse primero en una dirección web segura (HTTPS). Después se abre esa dirección en el móvil y se elige “Añadir a pantalla de inicio” o “Instalar aplicación” en el menú del navegador.
+
+Los datos de salud se guardan en el almacenamiento del navegador de ese móvil. No se sincronizan con otros dispositivos ni se envían a un servidor. Si borras los datos del navegador o cambias de teléfono, usa “Guardar CSV” para conservar una copia y “Recuperar CSV” para restaurarla.
+
+Para publicar la app, sube todos los archivos de esta carpeta a un alojamiento web estático que proporcione HTTPS, conservando juntos index.html, manifest.webmanifest, sw.js e icon.svg.
